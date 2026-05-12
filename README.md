@@ -1,6 +1,6 @@
 ## ATIVIDADE
 ### Semana 10 Aula 2
-### Banco de Dadod NoSQL
+### Banco de Dados NoSQL
 
 > **Banco de Dados Avançado – Otimização de Consultas em NoSQL (MongoDB)**
 
